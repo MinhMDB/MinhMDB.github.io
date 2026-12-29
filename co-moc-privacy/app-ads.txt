@@ -1,0 +1,4 @@
+# Google AdMob (Publisher ID thật của Cờ Mộc)
+google.com, pub-8697839827670093, DIRECT, f08c47fec0942fa0
+
+# Meta Audience Network (bổ sung dòng authorized seller của Meta nếu Meta Monetization Manager cung cấp khi cấu hình app-ads.txt)
